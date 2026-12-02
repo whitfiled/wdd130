@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Cascade Current Rafting for river adventure questions, reservations, and trip information.">
+    <meta name="author" content="James Grant Whitfiled">
+    <title>Contact Us | Cascade Current Rafting</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <img class="logo" src="images/cascade-logo.svg" alt="Cascade Current Rafting logo">
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html" aria-current="page">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-page">
+            <h1>Contact Cascade Current Rafting</h1>
+            <p class="contact-intro">Have a question about a trip, a reservation, or the river? Our team is ready to help you plan your next adventure.</p>
+
+            <div class="contact-layout">
+                <div class="contact-details">
+                    <h2>Find Us</h2>
+                    <address>
+                        Cascade Current Rafting<br>
+                        125 Riverbend Road<br>
+                        Cascade, Idaho 83611
+                    </address>
+                    <p><strong>Phone:</strong> <a href="tel:+12085550147">(208) 555-0147</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:hello@cascadecurrent.example">hello@cascadecurrent.example</a></p>
+                    <iframe class="map" src="https://www.google.com/maps?q=Boise%2C%20Idaho&output=embed" title="Map showing Cascade Current Rafting near Boise, Idaho" loading="lazy"></iframe>
+                </div>
+
+                <form class="contact-form" action="#" method="post">
+                    <h2>Send Us a Message</h2>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+
+                    <fieldset>
+                        <legend>What can we help you with?</legend>
+                        <label><input type="radio" name="purpose" value="general-inquiry" required> General Inquiry</label>
+                        <label><input type="radio" name="purpose" value="reservation-question"> Reservation Question</label>
+                        <label><input type="radio" name="purpose" value="website-suggestion"> Website Suggestion</label>
+                    </fieldset>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+
+                    <label class="checkbox-label" for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter">
+                        Please subscribe me to the monthly newsletter
+                    </label>
+
+                    <button class="button" type="submit">Send My Message</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="employees">
+            <h2>Meet Our Guides</h2>
+            <div class="employee-gallery">
+                <figure>
+                    <img src="images/rafting-team.jpg" alt="Alex Morgan preparing rafting equipment">
+                    <figcaption><strong>Alex Morgan</strong><span>Lead River Guide</span></figcaption>
+                </figure>
+                <figure>
+                    <img src="images/happy-rafters.svg" alt="Jordan Lee welcoming rafting guests">
+                    <figcaption><strong>Jordan Lee</strong><span>Guest Experience Manager</span></figcaption>
+                </figure>
+                <figure>
+                    <img src="images/rafting-canyon.jpg" alt="Taylor Brooks guiding a rafting trip through a canyon">
+                    <figcaption><strong>Taylor Brooks</strong><span>Safety and Training Guide</span></figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cascade Current Rafting | James Grant Whitfiled</p>
+        <nav class="socialmedia" aria-label="Social media links">
+            <a href="https://facebook.com" aria-label="Facebook"><img src="images/facebook.svg" alt="Facebook icon"></a>
+            <a href="https://linkedin.com" aria-label="LinkedIn"><img src="images/linkedin.svg" alt="LinkedIn icon"></a>
+            <a href="https://instagram.com" aria-label="Instagram"><img src="images/instagram.svg" alt="Instagram icon"></a>
+        </nav>
+    </footer>
+</body>
+
+</html>

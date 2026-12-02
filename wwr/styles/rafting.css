@@ -230,6 +230,117 @@ section {
     background: var(--accent1-color);
 }
 
+.contact-page h1,
+.employees h2 {
+    text-align: center;
+}
+
+.contact-intro {
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    text-align: center;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.contact-details,
+.contact-form {
+    display: grid;
+    align-content: start;
+    gap: 0.75rem;
+}
+
+.contact-details address {
+    font-style: normal;
+}
+
+.contact-details a {
+    color: var(--accent1-color);
+    font-weight: 700;
+}
+
+.map {
+    width: 100%;
+    min-height: 220px;
+    border: 0;
+    margin-top: 0.75rem;
+}
+
+.contact-form input:not([type="radio"]):not([type="checkbox"]),
+.contact-form textarea {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid #78939a;
+    font: inherit;
+}
+
+.contact-form fieldset {
+    display: grid;
+    gap: 0.5rem;
+    padding: 1rem;
+    border: 1px solid #78939a;
+}
+
+.contact-form legend {
+    padding: 0 0.35rem;
+    font-weight: 700;
+}
+
+.contact-form input[type="radio"],
+.contact-form input[type="checkbox"] {
+    margin-right: 0.4rem;
+    accent-color: var(--primary-color);
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.25rem;
+}
+
+.contact-form .button {
+    border: 0;
+    cursor: pointer;
+    justify-self: start;
+}
+
+.employees {
+    background: var(--accent2-color);
+}
+
+.employee-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.employee-gallery figure {
+    margin: 0;
+    background: white;
+}
+
+.employee-gallery img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.employee-gallery figcaption {
+    display: grid;
+    gap: 0.25rem;
+    padding: 1rem;
+}
+
+.employee-gallery figcaption span {
+    color: var(--accent1-color);
+}
+
 footer {
     display: flex;
     align-items: center;
@@ -283,7 +394,9 @@ footer {
     }
 
     .story-stats,
-    .history-layout {
+    .history-layout,
+    .contact-layout,
+    .employee-gallery {
         grid-template-columns: 1fr;
     }
 
